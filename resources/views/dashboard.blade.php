@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -44,8 +45,7 @@
 
         <div class="sidebar-wrapper">
             <nav class="mt-2">
-                <ul class="nav sidebar-menu flex-column"
-                    data-lte-toggle="treeview" role="menu">
+                <ul class="nav sidebar-menu flex-column" role="menu">
 
                     <li class="nav-item">
                         <a href="/" class="nav-link active">
@@ -55,14 +55,14 @@
                     </li>
 
                     <li class="nav-item">
-                        <a href="#" class="nav-link">
+                        <a href="{{ route('tugas.index') }}" class="nav-link">
                             <i class="nav-icon bi bi-journal-text"></i>
                             <p>Daftar Tugas</p>
                         </a>
                     </li>
 
                     <li class="nav-item">
-                        <a href="#" class="nav-link">
+                        <a href="{{ route('tugas.create') }}" class="nav-link">
                             <i class="nav-icon bi bi-plus-circle"></i>
                             <p>Tambah Tugas</p>
                         </a>
@@ -134,9 +134,7 @@
                 <div class="card">
 
                     <div class="card-header">
-                        <h3 class="card-title">
-                            Daftar Tugas Terbaru
-                        </h3>
+                        <h3 class="card-title">Daftar Tugas Terbaru</h3>
                     </div>
 
                     <div class="card-body table-responsive">
